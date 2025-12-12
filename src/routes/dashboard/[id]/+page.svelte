@@ -5,7 +5,7 @@
 	import { extract_inputs } from '$lib/inputs.utils.js';
 	import { delete_prompt, get_prompt, update_prompt } from '$lib/prompts.remote.js';
 	import { UpdatePromptSchema } from '$lib/prompts.schema.js';
-	import { to_raycast_snippet } from '$lib/prompts.utils.js';
+	import { to_raycast_snippet } from '$lib/raycast.utils.js';
 
 	let { params } = $props();
 
