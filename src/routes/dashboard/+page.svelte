@@ -6,7 +6,7 @@
 	import { extract_inputs } from '$lib/inputs.utils';
 	import { create_prompt, delete_prompt, get_prompts } from '$lib/prompts.remote';
 	import { CreatePromptSchema } from '$lib/prompts.schema';
-	import { to_raycast_snippet } from '$lib/prompts.utils';
+	import { to_raycast_snippet } from '$lib/raycast.utils';
 
 	const prompts = $derived(await get_prompts());
 </script>
